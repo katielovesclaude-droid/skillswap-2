@@ -121,10 +121,10 @@ function authView(mode, msg = ""){
     if (su){
       const name = $("#nm").value.trim(), college = $("#co").value.trim();
       if (!name || !college){ $("#go").disabled = false; return toast("Add your name and college"); }
-      if (!/@[\w.-]+\.(edu|ac\.in|edu\.in)$/i.test(email)){ $("#go").disabled = false; return toast("Use your college email (.edu or .ac.in)"); }
+      
       const { error } = await sb.auth.signUp({ email, password, options:{ data:{ name, college }, emailRedirectTo: location.origin } });
       if (error){ $("#go").disabled = false; return toast(error.message); }
-      authView("login", "Almost there. We sent a confirmation link to your college email. Tap it, then log in.");
+      authView("login", "Almost there. We sent a confirmation link to your  email. Tap it, then log in.");
     } else {
       const { error } = await sb.auth.signInWithPassword({ email, password });
       if (error){ $("#go").disabled = false; return toast(error.message); }
