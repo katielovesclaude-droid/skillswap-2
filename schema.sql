@@ -4,7 +4,7 @@ create extension if not exists pgcrypto;
 
 -- ---------- tables ----------
 create table allowed_domains (domain text primary key);
-insert into allowed_domains values ('edu'), ('ac.in'), ('edu.in');   -- add more college domains here
+insert into allowed_domains values ('@gmail.com'), ('@yahoo.com'), ('@outlook.com') on conflict do nothing;
 
 create table approved_spaces (name text primary key);
 insert into approved_spaces values ('Central Library'), ('Student Union Lounge'), ('Campus Cafeteria');
