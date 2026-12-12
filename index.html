@@ -7,7 +7,31 @@
 <meta name="description" content="Swap skills with students at your college. Teach what you know, learn what you want.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="manifest" href="/manifest.json">
+  <script>
+  const c = document.createElement('canvas');
+  c.width = c.height = 512;
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#6366f1';
+  ctx.fillRect(0, 0, 512, 512);
+  ctx.fillStyle = '#ffffff';
+  ctx.font = 'bold 220px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('SS', 256, 270);
+  const manifest = {
+    name: 'SkillSwap',
+    short_name: 'SkillSwap',
+    start_url: location.origin + '/',
+    display: 'standalone',
+    background_color: '#0f172a',
+    theme_color: '#6366f1',
+    icons: [{ src: c.toDataURL('image/png'), sizes: '512x512', type: 'image/png' }]
+  };
+  const link = document.createElement('link');
+  link.rel = 'manifest';
+  link.href = 'data:application/manifest+json,' + encodeURIComponent(JSON.stringify(manifest));
+  document.head.appendChild(link);
+</script>
 <script>
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js');
