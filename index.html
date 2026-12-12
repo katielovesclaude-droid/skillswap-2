@@ -43,8 +43,8 @@ a{color:var(--pri)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
 /* 1. Paste your Supabase project values here (Project Settings > API). The anon key is safe to publish. */
-const SUPABASE_URL = https://fsyaeulvwmlbtiuoguwi.supabase.co/rest/v1/
-const SUPABASE_ANON_KEY = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZzeWFldWx2d21sYnRpdW9ndXdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwNTg4NTEsImV4cCI6MjExMjYzNDg1MX0.XsYB9HzNS0NM1BO5xsc8SFmR5q0rl3T3EWpVBaa7JNE
+const SUPABASE_URL = "https://fsyaeulvwmlbtiuoguwi.supabase.co/"
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZzeWFldWx2d21sYnRpdW9ndXdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwNTg4NTEsImV4cCI6MjExMjYzNDg1MX0.XsYB9HzNS0NM1BO5xsc8SFmR5q0rl3T3EWpVBaa7JNE"
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
